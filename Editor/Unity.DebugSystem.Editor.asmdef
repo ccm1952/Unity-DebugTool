@@ -1,0 +1,18 @@
+{
+    "name": "Unity.DebugSystem.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:f728f6ae993f74d6dba4f13d72f121af"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
