@@ -1,0 +1,11 @@
+{
+    "name": "com.unity.gdprtool",
+    "version": "1.0.0",
+    "displayName": "SDK GDPR",
+    "description": "管理Google UMP 的Android封装",
+    "author":
+    {
+        "name": "ccm"
+    }
+}
+
