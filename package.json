@@ -1,0 +1,14 @@
+{
+    "name": "com.unity.kkxx.review",
+    "version": "1.0.0",
+    "displayName": "SDK ReviewSystem",
+    "description": "评分系统",
+    "author":
+    {
+        "name": "ccm"
+    },
+    "dependencies": {
+        "com.unity.nuget.newtonsoft-json" : "3.2.1"
+    }
+}
+
