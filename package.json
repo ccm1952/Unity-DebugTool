@@ -1,0 +1,10 @@
+{
+    "name": "com.unity.getandroidinfo",
+    "version": "1.1.5",
+    "displayName": "SDK AndroidInfo",
+    "description": "封装的获得安卓用户信息",
+
+    "author": {
+        "name": "ccm"
+    }
+}
