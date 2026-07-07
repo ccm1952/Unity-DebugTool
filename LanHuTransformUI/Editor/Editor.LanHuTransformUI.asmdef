@@ -1,0 +1,23 @@
+{
+    "name": "Editor.LanHuTransformUI",
+    "rootNamespace": "",
+    "references": [
+        "Runtime.LanHuTransformUI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.textmeshpro",
+            "expression": "",
+            "define": "HAS_TMP"
+        }
+    ],
+    "noEngineReferences": false
+}
